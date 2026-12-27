@@ -58,5 +58,15 @@
     "id": "jsaem",
     "name": "日本腹部救急医学会",
     "url": "https://www.jsaem63.org/"
-  }
+  },
+   {
+    "id": "jsps",
+    "name": "日本小児外科学会",
+    "url": "https://www.jsps.or.jp"
+  },
+   {
+    "id": "jshbps",
+    "name": "日本肝胆膵外科学会",
+    "url": "https://www.jshbps.jp"
+  },
 ]
