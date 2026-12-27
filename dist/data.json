@@ -479,10 +479,266 @@
       "note": null,
       "verified": "2026-12-26",
       "provenance": "公式サイト確認"
+    },
+    {
+      "id": "jrobo-20",
+      "society": "jrobo",
+      "number": 20,
+      "year": 2028,
+      "name": "日本ロボット外科学会",
+      "start": "2028-02-04",
+      "end": "2028-02-05",
+      "city": null,
+      "venue": "名古屋国際会議場",
+      "site": null,
+      "abstract": null,
+      "opens": null,
+      "deadline": null,
+      "time": null,
+      "planned": false,
+      "source": "https://j-robo.or.jp/shukai/",
+      "closed": false,
+      "note": "新規自動検出・開催情報を公式サイトで要確認",
+      "verified": "2026-12-27",
+      "provenance": "自動検出（未確認）"
+    },
+    {
+      "id": "jrobo-21",
+      "society": "jrobo",
+      "number": 21,
+      "year": 2029,
+      "name": "日本ロボット外科学会",
+      "start": "2029-03-02",
+      "end": "2029-03-03",
+      "city": null,
+      "venue": "福岡国際会議場",
+      "site": null,
+      "abstract": null,
+      "opens": null,
+      "deadline": null,
+      "time": null,
+      "planned": false,
+      "source": "https://j-robo.or.jp/shukai/",
+      "closed": false,
+      "note": "新規自動検出・開催情報を公式サイトで要確認",
+      "verified": "2026-12-27",
+      "provenance": "自動検出（未確認）"
+    },
+    {
+      "id": "jsge-114",
+      "society": "jsge",
+      "number": 114,
+      "year": 2028,
+      "name": "日本消化器病学会",
+      "start": "2028-04-27",
+      "end": "2028-04-29",
+      "city": null,
+      "venue": "仙台国際センター",
+      "site": null,
+      "abstract": null,
+      "opens": null,
+      "deadline": null,
+      "time": null,
+      "planned": false,
+      "source": "https://www.jsge.or.jp/conference/honbu/soukai/",
+      "closed": false,
+      "note": "新規自動検出・開催情報を公式サイトで要確認",
+      "verified": "2026-12-27",
+      "provenance": "自動検出（未確認）"
+    },
+    {
+      "id": "jsge-115",
+      "society": "jsge",
+      "number": 115,
+      "year": 2029,
+      "name": "日本消化器病学会",
+      "start": "2029-04-19",
+      "end": "2029-04-21",
+      "city": null,
+      "venue": "愛媛県県民文化会館",
+      "site": null,
+      "abstract": null,
+      "opens": null,
+      "deadline": null,
+      "time": null,
+      "planned": false,
+      "source": "https://www.jsge.or.jp/conference/honbu/soukai/",
+      "closed": false,
+      "note": "新規自動検出・開催情報を公式サイトで要確認",
+      "verified": "2026-12-27",
+      "provenance": "自動検出（未確認）"
     }
   ],
-  "updated": "2026-12-26",
-  "lastRun": null,
-  "checks": [],
-  "candidates": []
+  "updated": "2026-12-27",
+  "lastRun": "2026-12-27T14:13:26.389667+09:00",
+  "checks": [
+    {
+      "name": "日本外科学会",
+      "status": "巡回済み（要確認候補は別記）"
+    },
+    {
+      "name": "日本消化器外科学会",
+      "status": "巡回済み（要確認候補は別記）"
+    },
+    {
+      "name": "日本大腸肛門病学会",
+      "status": "巡回済み（要確認候補は別記）"
+    },
+    {
+      "name": "日本臨床外科学会",
+      "status": "巡回済み（要確認候補は別記）"
+    },
+    {
+      "name": "日本内視鏡外科学会",
+      "status": "巡回済み（要確認候補は別記）"
+    },
+    {
+      "name": "日本ヘルニア学会",
+      "status": "巡回済み（要確認候補は別記）"
+    },
+    {
+      "name": "日本ロボット外科学会",
+      "status": "巡回済み（要確認候補は別記）"
+    },
+    {
+      "name": "日本癌治療学会",
+      "status": "巡回済み（要確認候補は別記）"
+    },
+    {
+      "name": "日本消化器病学会",
+      "status": "巡回済み（要確認候補は別記）"
+    },
+    {
+      "name": "JDDW（日本消化器関連学会週間）",
+      "status": "巡回済み（要確認候補は別記）"
+    },
+    {
+      "name": "日本ストーマ・排泄リハビリテーション学会",
+      "status": "巡回済み（要確認候補は別記）"
+    },
+    {
+      "name": "日本腹部救急医学会",
+      "status": "巡回済み（要確認候補は別記）"
+    }
+  ],
+  "candidates": [
+    {
+      "society": "jsgs",
+      "number": 82,
+      "year": 2027,
+      "field": "deadline",
+      "old": "2026-12-15",
+      "new": null,
+      "source": "https://www.jsgs-meeting.jp/82/abstract/",
+      "reason": "延長表記あり・日程要確認"
+    },
+    {
+      "society": "jrobo",
+      "number": 20,
+      "year": 2028,
+      "start": "2028-02-04",
+      "end": "2028-02-05",
+      "venue": "名古屋国際会議場",
+      "site": null,
+      "source": "https://j-robo.or.jp/shukai/",
+      "reason": "新規開催回：会場・大会URLを要確認"
+    },
+    {
+      "society": "jrobo",
+      "number": 21,
+      "year": 2029,
+      "start": "2029-03-02",
+      "end": "2029-03-03",
+      "venue": "福岡国際会議場",
+      "site": null,
+      "source": "https://j-robo.or.jp/shukai/",
+      "reason": "新規開催回：会場・大会URLを要確認"
+    },
+    {
+      "society": "jrobo",
+      "number": 19,
+      "year": 2027,
+      "field": "deadline",
+      "old": "2026-10-13",
+      "new": null,
+      "source": "https://www.kwcs.jp/j-robo19/theme.html",
+      "reason": "延長表記あり・日程要確認"
+    },
+    {
+      "society": "jsco",
+      "number": 66,
+      "year": 2028,
+      "start": "2028-10-26",
+      "end": "2028-10-28",
+      "venue": null,
+      "site": null,
+      "source": "https://www.jsco.or.jp/",
+      "reason": "新規開催回：会場・大会URLを要確認"
+    },
+    {
+      "society": "jsco",
+      "number": 67,
+      "year": 2029,
+      "start": "2029-10-11",
+      "end": "2029-10-13",
+      "venue": null,
+      "site": null,
+      "source": "https://www.jsco.or.jp/",
+      "reason": "新規開催回：会場・大会URLを要確認"
+    },
+    {
+      "society": "jsco",
+      "number": 68,
+      "year": 2030,
+      "start": "2030-10-10",
+      "end": "2030-10-12",
+      "venue": null,
+      "site": null,
+      "source": "https://www.jsco.or.jp/",
+      "reason": "新規開催回：会場・大会URLを要確認"
+    },
+    {
+      "society": "jsco",
+      "number": 69,
+      "year": 2031,
+      "start": "2031-10-16",
+      "end": "2031-10-18",
+      "venue": null,
+      "site": null,
+      "source": "https://www.jsco.or.jp/",
+      "reason": "新規開催回：会場・大会URLを要確認"
+    },
+    {
+      "society": "jsge",
+      "number": 114,
+      "year": 2028,
+      "start": "2028-04-27",
+      "end": "2028-04-29",
+      "venue": "仙台国際センター",
+      "site": null,
+      "source": "https://www.jsge.or.jp/conference/honbu/soukai/",
+      "reason": "新規開催回：会場・大会URLを要確認"
+    },
+    {
+      "society": "jsge",
+      "number": 115,
+      "year": 2029,
+      "start": "2029-04-19",
+      "end": "2029-04-21",
+      "venue": "愛媛県県民文化会館",
+      "site": null,
+      "source": "https://www.jsge.or.jp/conference/honbu/soukai/",
+      "reason": "新規開催回：会場・大会URLを要確認"
+    },
+    {
+      "society": "jsge",
+      "number": 113,
+      "year": 2027,
+      "field": "deadline",
+      "old": "2026-09-30",
+      "new": null,
+      "source": "https://site2.convention.co.jp/113jsge/abstracts/",
+      "reason": "延長表記あり・日程要確認"
+    }
+  ]
 }
