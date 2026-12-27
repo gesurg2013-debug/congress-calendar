@@ -775,7 +775,7 @@
     }
   ],
   "updated": "2026-12-27",
-  "lastRun": "2026-12-27T14:56:00.481203+09:00",
+  "lastRun": "2026-12-28T06:43:49.509465+09:00",
   "checks": [
     {
       "name": "日本外科学会",
@@ -800,7 +800,7 @@
     {
       "name": "日本臨床外科学会",
       "society": "ringe",
-      "status": "開催情報 3 件・巡回成功 5 ページ",
+      "status": "開催情報 3 件・巡回成功 9 ページ",
       "errors": []
     },
     {
@@ -818,7 +818,7 @@
     {
       "name": "日本ロボット外科学会",
       "society": "jrobo",
-      "status": "開催情報 4 件・巡回成功 11 ページ",
+      "status": "開催情報 4 件・巡回成功 12 ページ",
       "errors": []
     },
     {
@@ -957,9 +957,9 @@
       "year": 2026,
       "start": "2026-04-10",
       "end": "2026-04-11",
-      "venue": "長良川国際会議場 岐阜県岐阜市長良福光2695-2",
-      "site": null,
-      "source": "https://j-robo.or.jp/shukai/list.php",
+      "venue": "長良川国際会議場",
+      "site": "https://www.congre.co.jp/j-robo18/",
+      "source": "https://j-robo.or.jp/shukai/vol18/",
       "planned": false,
       "reason": "会場候補が複数・公式サイトで要確認"
     },
@@ -972,6 +972,18 @@
       "venue": "案内",
       "site": "https://site2.convention.co.jp/",
       "source": "https://site2.convention.co.jp/113jsge/",
+      "planned": false,
+      "reason": "会場候補が複数・公式サイトで要確認"
+    },
+    {
+      "society": "jsge",
+      "number": 112,
+      "year": 2026,
+      "start": "2026-04-16",
+      "end": "2026-04-18",
+      "venue": "案内",
+      "site": null,
+      "source": "https://site2.convention.co.jp/112jsge/",
       "planned": false,
       "reason": "会場候補が複数・公式サイトで要確認"
     },
