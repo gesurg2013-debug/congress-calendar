@@ -577,69 +577,312 @@
       "note": "新規自動検出・開催情報を公式サイトで要確認",
       "verified": "2026-12-27",
       "provenance": "自動検出（未確認）"
+    },
+    {
+      "id": "jsps-64",
+      "society": "jsps",
+      "name": "日本小児外科学会",
+      "number": 64,
+      "year": 2027,
+      "start": "2027-05-27",
+      "end": "2027-05-29",
+      "city": "京都市",
+      "venue": "国立京都国際会館",
+      "site": "https://site2.convention.co.jp/jsps64/",
+      "abstract": "https://site2.convention.co.jp/jsps64/endai/",
+      "opens": null,
+      "deadline": "2026-12-01",
+      "time": "12:00",
+      "planned": false,
+      "source": "https://site2.convention.co.jp/jsps64/",
+      "closed": true,
+      "verified": "2026-12-27",
+      "provenance": "公式大会サイトで確認"
+    },
+    {
+      "id": "jshbps-39",
+      "society": "jshbps",
+      "name": "日本肝胆膵外科学会",
+      "number": 39,
+      "year": 2027,
+      "start": "2027-06-25",
+      "end": "2027-06-26",
+      "city": "さいたま市",
+      "venue": "大宮ソニックシティ",
+      "site": "https://www.congre.co.jp/jshbps2027/",
+      "abstract": "https://www.congre.co.jp/jshbps2027/abstract/",
+      "opens": "2026-10-20",
+      "deadline": "2027-01-14",
+      "time": "12:00",
+      "planned": false,
+      "source": "https://www.congre.co.jp/jshbps2027/outline/detail/",
+      "closed": false,
+      "verified": "2026-12-27",
+      "provenance": "公式大会サイトで確認（演題募集期間延長）"
+    },
+    {
+      "id": "jshbps-40",
+      "society": "jshbps",
+      "name": "日本肝胆膵外科学会",
+      "number": 40,
+      "year": 2028,
+      "start": "2028-06-02",
+      "end": "2028-06-03",
+      "city": "東京都",
+      "venue": "グランドニッコー東京 台場",
+      "site": null,
+      "abstract": null,
+      "opens": null,
+      "deadline": null,
+      "time": null,
+      "planned": false,
+      "source": "https://www.jshbps.jp/modules/meeting/index.php?content_id=1",
+      "closed": false,
+      "verified": "2026-12-27",
+      "provenance": "学会公式開催情報で確認"
+    },
+    {
+      "id": "ringe-88",
+      "society": "ringe",
+      "number": 88,
+      "year": 2026,
+      "name": "日本臨床外科学会",
+      "start": "2026-11-26",
+      "end": "2026-11-28",
+      "city": null,
+      "venue": null,
+      "site": "https://site2.convention.co.jp/88jsa/",
+      "abstract": null,
+      "opens": null,
+      "deadline": null,
+      "time": null,
+      "planned": false,
+      "source": "https://site2.convention.co.jp/88jsa/",
+      "closed": false,
+      "note": "自動検出・公式サイトで要確認",
+      "verified": "2026-12-27",
+      "provenance": "自動検出（未確認）"
+    },
+    {
+      "id": "jhs-24",
+      "society": "jhs",
+      "number": 24,
+      "year": 2026,
+      "name": "日本ヘルニア学会",
+      "start": "2026-11-06",
+      "end": "2026-11-07",
+      "city": null,
+      "venue": "グランキューブ大阪(大阪国際会議場)(大阪)",
+      "site": null,
+      "abstract": null,
+      "opens": null,
+      "deadline": null,
+      "time": null,
+      "planned": false,
+      "source": "https://www.jhs.gr.jp/sessions_report.html",
+      "closed": false,
+      "note": "自動検出・公式サイトで要確認",
+      "verified": "2026-12-27",
+      "provenance": "自動検出（未確認）"
+    },
+    {
+      "id": "jrobo-18",
+      "society": "jrobo",
+      "number": 18,
+      "year": 2026,
+      "name": "日本ロボット外科学会",
+      "start": "2026-04-10",
+      "end": "2026-04-11",
+      "city": null,
+      "venue": null,
+      "site": "https://j-robo.or.jp/shukai/vol18/",
+      "abstract": null,
+      "opens": null,
+      "deadline": null,
+      "time": null,
+      "planned": false,
+      "source": "https://j-robo.or.jp/shukai/list.php",
+      "closed": false,
+      "note": "自動検出・公式サイトで要確認",
+      "verified": "2026-12-27",
+      "provenance": "自動検出（未確認）"
+    },
+    {
+      "id": "jsco-64",
+      "society": "jsco",
+      "number": 64,
+      "year": 2026,
+      "name": "日本癌治療学会",
+      "start": "2026-10-22",
+      "end": "2026-10-24",
+      "city": null,
+      "venue": "神戸コンベンションセンター(神戸国際会議場、神戸国際展示場、神戸ポートピアホテル)",
+      "site": "https://congress.jsco.or.jp/jsco2026/",
+      "abstract": null,
+      "opens": null,
+      "deadline": null,
+      "time": null,
+      "planned": false,
+      "source": "https://congress.jsco.or.jp/jsco2026/index/page/id/334",
+      "closed": false,
+      "note": "自動検出・公式サイトで要確認",
+      "verified": "2026-12-27",
+      "provenance": "自動検出（未確認）"
+    },
+    {
+      "id": "jsge-112",
+      "society": "jsge",
+      "number": 112,
+      "year": 2026,
+      "name": "日本消化器病学会",
+      "start": "2026-04-16",
+      "end": "2026-04-18",
+      "city": null,
+      "venue": "案内",
+      "site": "https://site2.convention.co.jp/112jsge/",
+      "abstract": null,
+      "opens": null,
+      "deadline": null,
+      "time": null,
+      "planned": false,
+      "source": "https://site2.convention.co.jp/112jsge/",
+      "closed": false,
+      "note": "自動検出・公式サイトで要確認",
+      "verified": "2026-12-27",
+      "provenance": "自動検出（未確認）"
+    },
+    {
+      "id": "jshbps-38",
+      "society": "jshbps",
+      "number": 38,
+      "year": 2026,
+      "name": "日本肝胆膵外科学会",
+      "start": "2026-05-22",
+      "end": "2026-05-23",
+      "city": null,
+      "venue": null,
+      "site": "https://www.congre.co.jp/jshbps2026/index.html",
+      "abstract": null,
+      "opens": null,
+      "deadline": null,
+      "time": null,
+      "planned": false,
+      "source": "https://www.congre.co.jp/jshbps2026/outline/index.html",
+      "closed": false,
+      "note": "自動検出・公式サイトで要確認",
+      "verified": "2026-12-27",
+      "provenance": "自動検出（未確認）"
     }
   ],
   "updated": "2026-12-27",
-  "lastRun": "2026-12-27T14:35:02.946724+09:00",
+  "lastRun": "2026-12-27T14:56:00.481203+09:00",
   "checks": [
     {
       "name": "日本外科学会",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "jss",
+      "status": "開催情報 1 件・巡回成功 7 ページ（一部取得不可 1 件）",
+      "errors": [
+        "https://jp.jssoc.or.jp/jss126/: robots.txt disallows or unavailable"
+      ]
     },
     {
       "name": "日本消化器外科学会",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "jsgs",
+      "status": "開催情報 2 件・巡回成功 11 ページ",
+      "errors": []
     },
     {
       "name": "日本大腸肛門病学会",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "jscp",
+      "status": "開催情報 3 件・巡回成功 8 ページ",
+      "errors": []
     },
     {
       "name": "日本臨床外科学会",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "ringe",
+      "status": "開催情報 3 件・巡回成功 5 ページ",
+      "errors": []
     },
     {
       "name": "日本内視鏡外科学会",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "jses",
+      "status": "開催情報 2 件・巡回成功 4 ページ",
+      "errors": []
     },
     {
       "name": "日本ヘルニア学会",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "jhs",
+      "status": "開催情報 3 件・巡回成功 10 ページ",
+      "errors": []
     },
     {
       "name": "日本ロボット外科学会",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "jrobo",
+      "status": "開催情報 4 件・巡回成功 11 ページ",
+      "errors": []
     },
     {
       "name": "日本癌治療学会",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "jsco",
+      "status": "開催情報 2 件・巡回成功 10 ページ（一部取得不可 1 件）",
+      "errors": [
+        "https://www.instagram.com/p/DJVd4mDT8WO/?utm_source=ig_embed&utm_campaign=loading: robots.txt disallows or unavailable"
+      ]
     },
     {
       "name": "日本消化器病学会",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "jsge",
+      "status": "開催情報 4 件・巡回成功 12 ページ",
+      "errors": []
     },
     {
       "name": "JDDW（日本消化器関連学会週間）",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "jddw",
+      "status": "開催情報 1 件・巡回成功 11 ページ",
+      "errors": []
     },
     {
       "name": "日本ストーマ・排泄リハビリテーション学会",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "jsscr",
+      "status": "開催情報 2 件・巡回成功 11 ページ（一部取得不可 1 件）",
+      "errors": [
+        "https://www.congre.co.jp/jna2026/: 404 Client Error: Not Found for url: https://www.congre.co.jp/jna2026/"
+      ]
     },
     {
       "name": "日本腹部救急医学会",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "jsaem",
+      "status": "開催情報 1 件・巡回成功 4 ページ",
+      "errors": []
     },
     {
       "name": "日本小児外科学会",
-      "status": "取得失敗：robots.txt disallows or unavailable"
+      "society": "jsps",
+      "status": "開催情報 1 件・巡回成功 5 ページ（一部取得不可 1 件）",
+      "errors": [
+        "https://www.jsps.or.jp: robots.txt disallows or unavailable"
+      ]
     },
     {
       "name": "日本肝胆膵外科学会",
-      "status": "巡回済み（要確認候補は別記）"
+      "society": "jshbps",
+      "status": "開催情報 3 件・巡回成功 9 ページ",
+      "errors": []
     }
   ],
   "candidates": [
+    {
+      "society": "jss",
+      "number": 127,
+      "year": 2027,
+      "start": "2027-04-08",
+      "end": "2027-04-10",
+      "venue": "のご案内",
+      "site": null,
+      "source": "https://www.jssoc.or.jp/jss127/outline.html",
+      "planned": false,
+      "reason": "会場候補が複数・公式サイトで要確認"
+    },
     {
       "society": "jsgs",
       "number": 82,
@@ -651,58 +894,86 @@
       "reason": "延長表記あり・日程要確認"
     },
     {
-      "society": "jrobo",
-      "number": 19,
-      "year": 2027,
+      "society": "ringe",
+      "number": 88,
+      "year": 2026,
+      "start": "2026-11-26",
+      "end": "2026-11-28",
+      "venue": "のご案内",
+      "site": null,
+      "source": "https://site2.convention.co.jp/88jsa/",
+      "planned": false,
+      "reason": "会場候補が複数・公式サイトで要確認"
+    },
+    {
+      "society": "ringe",
+      "number": 88,
+      "year": 2026,
       "field": "deadline",
-      "old": "2026-10-13",
+      "old": null,
       "new": null,
-      "source": "https://www.kwcs.jp/j-robo19/theme.html",
+      "source": "https://site2.convention.co.jp/88jsa/endai/",
       "reason": "延長表記あり・日程要確認"
     },
     {
-      "society": "jsco",
-      "number": 66,
-      "year": 2028,
-      "start": "2028-10-26",
-      "end": "2028-10-28",
-      "venue": null,
-      "site": null,
-      "source": "https://www.jsco.or.jp/",
-      "reason": "新規開催回：会場・大会URLを要確認"
+      "society": "jses",
+      "number": 40,
+      "year": 2027,
+      "start": "2027-12-09",
+      "end": "2027-12-11",
+      "venue": "名古屋国際会議場、ANAクラウンプラザホテルグランコート名古屋",
+      "site": "https://site2.convention.co.jp/jses2027/",
+      "source": "https://www.jses.or.jp/modules/soukai/index.php?content_id=1",
+      "planned": false,
+      "reason": "会場候補が複数・公式サイトで要確認"
     },
     {
-      "society": "jsco",
-      "number": 67,
-      "year": 2029,
-      "start": "2029-10-11",
-      "end": "2029-10-13",
-      "venue": null,
+      "society": "jhs",
+      "number": 25,
+      "year": 2027,
+      "start": "2027-06-25",
+      "end": "2027-06-26",
+      "venue": "福岡国際会議場(福岡)",
       "site": null,
-      "source": "https://www.jsco.or.jp/",
-      "reason": "新規開催回：会場・大会URLを要確認"
+      "source": "https://www.jhs.gr.jp/sessions_info.html",
+      "planned": false,
+      "reason": "会場候補が複数・公式サイトで要確認"
     },
     {
-      "society": "jsco",
-      "number": 68,
-      "year": 2030,
-      "start": "2030-10-10",
-      "end": "2030-10-12",
-      "venue": null,
-      "site": null,
-      "source": "https://www.jsco.or.jp/",
-      "reason": "新規開催回：会場・大会URLを要確認"
+      "society": "jrobo",
+      "number": 19,
+      "year": 2027,
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "venue": "神戸国際会議場・神戸国際展示場3号館",
+      "site": "https://www.kwcs.jp/j-robo19/",
+      "source": "https://j-robo.or.jp/shukai/",
+      "planned": false,
+      "reason": "会場候補が複数・公式サイトで要確認"
     },
     {
-      "society": "jsco",
-      "number": 69,
-      "year": 2031,
-      "start": "2031-10-16",
-      "end": "2031-10-18",
-      "venue": null,
+      "society": "jrobo",
+      "number": 18,
+      "year": 2026,
+      "start": "2026-04-10",
+      "end": "2026-04-11",
+      "venue": "長良川国際会議場 岐阜県岐阜市長良福光2695-2",
       "site": null,
-      "source": "https://www.jsco.or.jp/",
-      "reason": "新規開催回：会場・大会URLを要確認"
+      "source": "https://j-robo.or.jp/shukai/list.php",
+      "planned": false,
+      "reason": "会場候補が複数・公式サイトで要確認"
+    },
+    {
+      "society": "jsge",
+      "number": 113,
+      "year": 2027,
+      "start": "2027-05-06",
+      "end": "2027-05-08",
+      "venue": "案内",
+      "site": "https://site2.convention.co.jp/",
+      "source": "https://site2.convention.co.jp/113jsge/",
+      "planned": false,
+      "reason": "会場候補が複数・公式サイトで要確認"
     },
     {
       "society": "jsge",
@@ -713,6 +984,85 @@
       "new": null,
       "source": "https://site2.convention.co.jp/113jsge/abstracts/",
       "reason": "延長表記あり・日程要確認"
+    },
+    {
+      "society": "jddw",
+      "number": 35,
+      "year": 2027,
+      "field": "site",
+      "old": "https://www.jddw.jp/jddw2027/index.html",
+      "new": null,
+      "source": "https://www.jddw.jp/jddw2027/index.html",
+      "reason": "大会名・開催回の一致を確認できない"
+    },
+    {
+      "society": "jsps",
+      "number": 63,
+      "year": 2026,
+      "start": "2026-06-09",
+      "end": "2026-06-13",
+      "venue": "名古屋コンベンションホール",
+      "site": null,
+      "source": "https://site2.convention.co.jp/jsps-aaps2026/",
+      "planned": false,
+      "reason": "開催日の候補が競合・要確認"
+    },
+    {
+      "society": "jsps",
+      "number": 63,
+      "year": 2026,
+      "start": "2026-06-11",
+      "end": "2026-06-13",
+      "venue": "名古屋コンベンションホール",
+      "site": null,
+      "source": "https://site2.convention.co.jp/jsps-aaps2026/info/",
+      "planned": false,
+      "reason": "開催日の候補が競合・要確認"
+    },
+    {
+      "society": "jsps",
+      "number": 64,
+      "year": 2027,
+      "field": "deadline",
+      "old": "2026-12-01",
+      "new": null,
+      "source": "https://site2.convention.co.jp/jsps64/endai/",
+      "reason": "延長表記あり・日程要確認"
+    },
+    {
+      "society": "jshbps",
+      "number": 39,
+      "year": 2027,
+      "start": "2027-06-25",
+      "end": "2027-06-26",
+      "venue": "大宮ソニックシティ",
+      "site": null,
+      "source": "https://www.jshbps.jp/modules/meeting/index.php?content_id=1",
+      "planned": false,
+      "reason": "会場候補が複数・公式サイトで要確認"
+    },
+    {
+      "society": "jshbps",
+      "number": 38,
+      "year": 2026,
+      "start": "2026-05-22",
+      "end": "2026-05-23",
+      "venue": "のご案内",
+      "site": "https://www.congre.co.jp/jshbps2026/index.html",
+      "source": "https://www.congre.co.jp/jshbps2026/outline/index.html",
+      "planned": false,
+      "reason": "会場候補が複数・公式サイトで要確認"
+    },
+    {
+      "society": "jshbps",
+      "number": 39,
+      "year": 2027,
+      "field": "deadline",
+      "old": "2027-01-14",
+      "new": null,
+      "source": "https://www.congre.co.jp/jshbps2027/abstract/",
+      "reason": "延長表記あり・日程要確認"
     }
-  ]
+  ],
+  "engineVersion": 2
 }
