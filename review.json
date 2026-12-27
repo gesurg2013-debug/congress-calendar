@@ -11,28 +11,6 @@
   },
   {
     "society": "jrobo",
-    "number": 20,
-    "year": 2028,
-    "start": "2028-02-04",
-    "end": "2028-02-05",
-    "venue": "名古屋国際会議場",
-    "site": null,
-    "source": "https://j-robo.or.jp/shukai/",
-    "reason": "新規開催回：会場・大会URLを要確認"
-  },
-  {
-    "society": "jrobo",
-    "number": 21,
-    "year": 2029,
-    "start": "2029-03-02",
-    "end": "2029-03-03",
-    "venue": "福岡国際会議場",
-    "site": null,
-    "source": "https://j-robo.or.jp/shukai/",
-    "reason": "新規開催回：会場・大会URLを要確認"
-  },
-  {
-    "society": "jrobo",
     "number": 19,
     "year": 2027,
     "field": "deadline",
@@ -83,28 +61,6 @@
     "venue": null,
     "site": null,
     "source": "https://www.jsco.or.jp/",
-    "reason": "新規開催回：会場・大会URLを要確認"
-  },
-  {
-    "society": "jsge",
-    "number": 114,
-    "year": 2028,
-    "start": "2028-04-27",
-    "end": "2028-04-29",
-    "venue": "仙台国際センター",
-    "site": null,
-    "source": "https://www.jsge.or.jp/conference/honbu/soukai/",
-    "reason": "新規開催回：会場・大会URLを要確認"
-  },
-  {
-    "society": "jsge",
-    "number": 115,
-    "year": 2029,
-    "start": "2029-04-19",
-    "end": "2029-04-21",
-    "venue": "愛媛県県民文化会館",
-    "site": null,
-    "source": "https://www.jsge.or.jp/conference/honbu/soukai/",
     "reason": "新規開催回：会場・大会URLを要確認"
   },
   {
