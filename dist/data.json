@@ -59,6 +59,16 @@
       "id": "jsaem",
       "name": "日本腹部救急医学会",
       "url": "https://www.jsaem63.org/"
+    },
+    {
+      "id": "jsps",
+      "name": "日本小児外科学会",
+      "url": "https://www.jsps.or.jp"
+    },
+    {
+      "id": "jshbps",
+      "name": "日本肝胆膵外科学会",
+      "url": "https://www.jshbps.jp"
     }
   ],
   "meetings": [
@@ -570,7 +580,7 @@
     }
   ],
   "updated": "2026-12-27",
-  "lastRun": "2026-12-27T14:17:00.656116+09:00",
+  "lastRun": "2026-12-27T14:35:02.946724+09:00",
   "checks": [
     {
       "name": "日本外科学会",
@@ -618,6 +628,14 @@
     },
     {
       "name": "日本腹部救急医学会",
+      "status": "巡回済み（要確認候補は別記）"
+    },
+    {
+      "name": "日本小児外科学会",
+      "status": "取得失敗：robots.txt disallows or unavailable"
+    },
+    {
+      "name": "日本肝胆膵外科学会",
       "status": "巡回済み（要確認候補は別記）"
     }
   ],
