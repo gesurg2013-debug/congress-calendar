@@ -1,0 +1,62 @@
+[
+  {
+    "id": "jss",
+    "name": "日本外科学会",
+    "url": "https://www.jssoc.or.jp/modules/meeting/index.php?content_id=3"
+  },
+  {
+    "id": "jsgs",
+    "name": "日本消化器外科学会",
+    "url": "https://www.jsgs.or.jp/meeting/general/sokai-2/"
+  },
+  {
+    "id": "jscp",
+    "name": "日本大腸肛門病学会",
+    "url": "https://www.coloproctology.gr.jp/modules/seminar/index.php?content_id=2"
+  },
+  {
+    "id": "ringe",
+    "name": "日本臨床外科学会",
+    "url": "https://www.ringe.jp/meeting/"
+  },
+  {
+    "id": "jses",
+    "name": "日本内視鏡外科学会",
+    "url": "https://www.jses.or.jp/modules/soukai/index.php?content_id=1"
+  },
+  {
+    "id": "jhs",
+    "name": "日本ヘルニア学会",
+    "url": "https://www.jhs.gr.jp/sessions_info.html"
+  },
+  {
+    "id": "jrobo",
+    "name": "日本ロボット外科学会",
+    "url": "https://j-robo.or.jp/shukai/"
+  },
+  {
+    "id": "jsco",
+    "name": "日本癌治療学会",
+    "url": "https://www.jsco.or.jp/"
+  },
+  {
+    "id": "jsge",
+    "name": "日本消化器病学会",
+    "url": "https://www.jsge.or.jp/conference/honbu/soukai/"
+  },
+  {
+    "id": "jddw",
+    "name": "JDDW（日本消化器関連学会週間）",
+    "url": "https://www.jsgs.or.jp/meeting/annualmeeting/jddw/"
+  },
+  {
+    "id": "jsscr",
+    "name": "日本ストーマ・排泄リハビリテーション学会",
+    "url": "https://www.jsscr.jp/info/soukai.html"
+  },
+  {
+    "id": "jsaem",
+    "name": "日本腹部救急医学会",
+    "url": "https://www.jsaem63.org/"
+  }
+]
