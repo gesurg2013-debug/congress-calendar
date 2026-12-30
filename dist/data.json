@@ -775,7 +775,7 @@
     }
   ],
   "updated": "2026-12-29",
-  "lastRun": "2026-12-30T06:52:02.911393+09:00",
+  "lastRun": "2026-12-31T06:52:15.047441+09:00",
   "checks": [
     {
       "name": "日本外科学会",
@@ -824,8 +824,9 @@
     {
       "name": "日本癌治療学会",
       "society": "jsco",
-      "status": "開催情報 2 件・巡回成功 11 ページ（一部取得不可 2 件）",
+      "status": "開催情報 2 件・巡回成功 9 ページ（一部取得不可 3 件）",
       "errors": [
+        "https://www.jsco.or.jp/annualmeeting_seminar/future_annualmeeting.html: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
         "https://www.instagram.com/p/DJVd4mDT8WO/?utm_source=ig_embed&utm_campaign=loading: robots.txt disallows or unavailable",
         "https://congress.jsco.or.jp/jsco2027/disabled: 404 Client Error: Not Found for url: https://congress.jsco.or.jp/jsco2027/disabled"
       ]
