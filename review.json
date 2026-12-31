@@ -25,18 +25,6 @@
     "society": "ringe",
     "number": 88,
     "year": 2026,
-    "start": "2026-11-26",
-    "end": "2026-11-28",
-    "venue": "のご案内",
-    "site": null,
-    "source": "https://site2.convention.co.jp/88jsa/",
-    "planned": false,
-    "reason": "会場候補が複数・公式サイトで要確認"
-  },
-  {
-    "society": "ringe",
-    "number": 88,
-    "year": 2026,
     "field": "deadline",
     "old": null,
     "new": null,
@@ -80,18 +68,6 @@
     "reason": "会場候補が複数・公式サイトで要確認"
   },
   {
-    "society": "jrobo",
-    "number": 18,
-    "year": 2026,
-    "start": "2026-04-10",
-    "end": "2026-04-11",
-    "venue": "長良川国際会議場",
-    "site": "https://www.congre.co.jp/j-robo18/",
-    "source": "https://j-robo.or.jp/shukai/vol18/",
-    "planned": false,
-    "reason": "会場候補が複数・公式サイトで要確認"
-  },
-  {
     "society": "jsge",
     "number": 113,
     "year": 2027,
@@ -100,18 +76,6 @@
     "venue": "案内",
     "site": "https://site2.convention.co.jp/",
     "source": "https://site2.convention.co.jp/113jsge/",
-    "planned": false,
-    "reason": "会場候補が複数・公式サイトで要確認"
-  },
-  {
-    "society": "jsge",
-    "number": 112,
-    "year": 2026,
-    "start": "2026-04-16",
-    "end": "2026-04-18",
-    "venue": "案内",
-    "site": null,
-    "source": "https://site2.convention.co.jp/112jsge/",
     "planned": false,
     "reason": "会場候補が複数・公式サイトで要確認"
   },
@@ -137,30 +101,6 @@
   },
   {
     "society": "jsps",
-    "number": 63,
-    "year": 2026,
-    "start": "2026-06-09",
-    "end": "2026-06-13",
-    "venue": "名古屋コンベンションホール",
-    "site": null,
-    "source": "https://site2.convention.co.jp/jsps-aaps2026/",
-    "planned": false,
-    "reason": "開催日の候補が競合・要確認"
-  },
-  {
-    "society": "jsps",
-    "number": 63,
-    "year": 2026,
-    "start": "2026-06-11",
-    "end": "2026-06-13",
-    "venue": "名古屋コンベンションホール",
-    "site": null,
-    "source": "https://site2.convention.co.jp/jsps-aaps2026/info/",
-    "planned": false,
-    "reason": "開催日の候補が競合・要確認"
-  },
-  {
-    "society": "jsps",
     "number": 64,
     "year": 2027,
     "field": "deadline",
@@ -178,18 +118,6 @@
     "venue": "大宮ソニックシティ",
     "site": null,
     "source": "https://www.jshbps.jp/modules/meeting/index.php?content_id=1",
-    "planned": false,
-    "reason": "会場候補が複数・公式サイトで要確認"
-  },
-  {
-    "society": "jshbps",
-    "number": 38,
-    "year": 2026,
-    "start": "2026-05-22",
-    "end": "2026-05-23",
-    "venue": "のご案内",
-    "site": "https://www.congre.co.jp/jshbps2026/index.html",
-    "source": "https://www.congre.co.jp/jshbps2026/outline/index.html",
     "planned": false,
     "reason": "会場候補が複数・公式サイトで要確認"
   },

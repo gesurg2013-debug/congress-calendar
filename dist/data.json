@@ -775,7 +775,7 @@
     }
   ],
   "updated": "2026-12-29",
-  "lastRun": "2026-12-31T06:52:15.047441+09:00",
+  "lastRun": "2027-01-01T06:47:36.353029+09:00",
   "checks": [
     {
       "name": "日本外科学会",
@@ -800,7 +800,7 @@
     {
       "name": "日本臨床外科学会",
       "society": "ringe",
-      "status": "開催情報 3 件・巡回成功 9 ページ",
+      "status": "開催情報 2 件・巡回成功 9 ページ",
       "errors": []
     },
     {
@@ -812,21 +812,20 @@
     {
       "name": "日本ヘルニア学会",
       "society": "jhs",
-      "status": "開催情報 3 件・巡回成功 10 ページ",
+      "status": "開催情報 2 件・巡回成功 8 ページ",
       "errors": []
     },
     {
       "name": "日本ロボット外科学会",
       "society": "jrobo",
-      "status": "開催情報 4 件・巡回成功 12 ページ",
+      "status": "開催情報 3 件・巡回成功 12 ページ",
       "errors": []
     },
     {
       "name": "日本癌治療学会",
       "society": "jsco",
-      "status": "開催情報 2 件・巡回成功 9 ページ（一部取得不可 3 件）",
+      "status": "開催情報 1 件・巡回成功 11 ページ（一部取得不可 2 件）",
       "errors": [
-        "https://www.jsco.or.jp/annualmeeting_seminar/future_annualmeeting.html: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
         "https://www.instagram.com/p/DJVd4mDT8WO/?utm_source=ig_embed&utm_campaign=loading: robots.txt disallows or unavailable",
         "https://congress.jsco.or.jp/jsco2027/disabled: 404 Client Error: Not Found for url: https://congress.jsco.or.jp/jsco2027/disabled"
       ]
@@ -834,7 +833,7 @@
     {
       "name": "日本消化器病学会",
       "society": "jsge",
-      "status": "開催情報 4 件・巡回成功 12 ページ",
+      "status": "開催情報 3 件・巡回成功 12 ページ",
       "errors": []
     },
     {
@@ -868,7 +867,7 @@
     {
       "name": "日本肝胆膵外科学会",
       "society": "jshbps",
-      "status": "開催情報 3 件・巡回成功 9 ページ",
+      "status": "開催情報 2 件・巡回成功 9 ページ",
       "errors": []
     }
   ],
@@ -894,18 +893,6 @@
       "new": null,
       "source": "https://www.jsgs-meeting.jp/82/abstract/",
       "reason": "延長表記あり・日程要確認"
-    },
-    {
-      "society": "ringe",
-      "number": 88,
-      "year": 2026,
-      "start": "2026-11-26",
-      "end": "2026-11-28",
-      "venue": "のご案内",
-      "site": null,
-      "source": "https://site2.convention.co.jp/88jsa/",
-      "planned": false,
-      "reason": "会場候補が複数・公式サイトで要確認"
     },
     {
       "society": "ringe",
@@ -954,18 +941,6 @@
       "reason": "会場候補が複数・公式サイトで要確認"
     },
     {
-      "society": "jrobo",
-      "number": 18,
-      "year": 2026,
-      "start": "2026-04-10",
-      "end": "2026-04-11",
-      "venue": "長良川国際会議場",
-      "site": "https://www.congre.co.jp/j-robo18/",
-      "source": "https://j-robo.or.jp/shukai/vol18/",
-      "planned": false,
-      "reason": "会場候補が複数・公式サイトで要確認"
-    },
-    {
       "society": "jsge",
       "number": 113,
       "year": 2027,
@@ -974,18 +949,6 @@
       "venue": "案内",
       "site": "https://site2.convention.co.jp/",
       "source": "https://site2.convention.co.jp/113jsge/",
-      "planned": false,
-      "reason": "会場候補が複数・公式サイトで要確認"
-    },
-    {
-      "society": "jsge",
-      "number": 112,
-      "year": 2026,
-      "start": "2026-04-16",
-      "end": "2026-04-18",
-      "venue": "案内",
-      "site": null,
-      "source": "https://site2.convention.co.jp/112jsge/",
       "planned": false,
       "reason": "会場候補が複数・公式サイトで要確認"
     },
@@ -1011,30 +974,6 @@
     },
     {
       "society": "jsps",
-      "number": 63,
-      "year": 2026,
-      "start": "2026-06-09",
-      "end": "2026-06-13",
-      "venue": "名古屋コンベンションホール",
-      "site": null,
-      "source": "https://site2.convention.co.jp/jsps-aaps2026/",
-      "planned": false,
-      "reason": "開催日の候補が競合・要確認"
-    },
-    {
-      "society": "jsps",
-      "number": 63,
-      "year": 2026,
-      "start": "2026-06-11",
-      "end": "2026-06-13",
-      "venue": "名古屋コンベンションホール",
-      "site": null,
-      "source": "https://site2.convention.co.jp/jsps-aaps2026/info/",
-      "planned": false,
-      "reason": "開催日の候補が競合・要確認"
-    },
-    {
-      "society": "jsps",
       "number": 64,
       "year": 2027,
       "field": "deadline",
@@ -1052,18 +991,6 @@
       "venue": "大宮ソニックシティ",
       "site": null,
       "source": "https://www.jshbps.jp/modules/meeting/index.php?content_id=1",
-      "planned": false,
-      "reason": "会場候補が複数・公式サイトで要確認"
-    },
-    {
-      "society": "jshbps",
-      "number": 38,
-      "year": 2026,
-      "start": "2026-05-22",
-      "end": "2026-05-23",
-      "venue": "のご案内",
-      "site": "https://www.congre.co.jp/jshbps2026/index.html",
-      "source": "https://www.congre.co.jp/jshbps2026/outline/index.html",
       "planned": false,
       "reason": "会場候補が複数・公式サイトで要確認"
     },
